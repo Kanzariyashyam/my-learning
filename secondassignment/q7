@@ -1,0 +1,20 @@
+
+while True:
+    print("Enter quit to exit\n")
+    m=input("Enter the number")
+    
+    if(m=="quit"):
+        print("exit\n")
+        break
+
+    n=int(m)
+    if(n>0):
+        print("Number is positive\n")
+    elif(n<0):
+        print("number is negetive\n")
+    elif(n==0):
+        print("Zero\n")
+    else:
+        print("Enter valid input\n")
+    
+
